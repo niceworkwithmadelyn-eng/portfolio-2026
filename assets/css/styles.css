@@ -212,7 +212,7 @@
 }
 .hero-name {
   font-family: 'Asphodel', serif;
-  font-size: clamp(100px, 12vw, 210px);
+  font-size: clamp(120px, 16vw, 280px);
   font-weight: 400;
   line-height: 0.9;
   letter-spacing: -0.045em;
