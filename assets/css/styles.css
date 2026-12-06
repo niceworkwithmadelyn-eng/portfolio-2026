@@ -199,13 +199,38 @@
     font-style: normal;
     font-display: swap;
 }
-@font-face {
+
+
+/* ================================
+   ASPHODEL FONT 
+================================ */
+  @font-face {
     font-family: 'Asphodel';
     src: url('../fonts/Asphodel.otf') format('opentype');
     font-style: normal;
     font-display: swap;
 }
-  
+.hero-name {
+  font-family: 'Asphodel', serif;
+  font-size: clamp(100px, 12vw, 210px);
+  font-weight: 400;
+  line-height: 0.9;
+  letter-spacing: -0.045em;
+
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+
+  margin: 0;
+  padding: 0.12em 0 0.18em;
+  overflow: visible;
+}
+
+.hero-name span {
+  display: block;
+  line-height: 0.9;
+}
+
 :root {
   /* Colour: neutral ground, dark ink, two quiet accents.
      Text colours below all meet WCAG AA contrast on --bg and --wash. */
