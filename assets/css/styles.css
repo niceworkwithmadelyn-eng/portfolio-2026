@@ -229,8 +229,8 @@
 /* Huong Nhi - Mioya */
 .hero-name__first {
   font-family: 'Mioya', serif;
-  font-size: clamp(40px, 10vw, 100px);
-  font-weight: 400;
+  font-size: clamp(55px, 10vw, 120px);
+  font-weight: 300;
   line-height: 1;
 }
 
