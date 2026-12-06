@@ -211,28 +211,35 @@
     font-display: swap;
 }
 
+
 .hero-name {
   display: flex;
   flex-direction: column;
-  align-items: flex-start;
-  font-size: clamp(140px, 18vw, 340px);
-  line-height: 0.9;
-  letter-spacing: -0.045em;
-  margin: 0;
+  align-items: center;
+  text-align: center;
+
+  width: 100%;
+  margin: 0 auto;
   padding: 0.12em 0 0.18em;
+
+  line-height: 0.9;
   overflow: visible;
 }
 
 /* Huong Nhi - Mioya */
 .hero-name__first {
   font-family: 'Mioya', serif;
+  font-size: clamp(90px, 10vw, 190px);
   font-weight: 400;
+  line-height: 1;
 }
 
 /* Madelyn - Asphodel */
 .hero-name__last {
   font-family: 'Asphodel', serif;
-
+  font-size: clamp(150px, 19vw, 360px);
+  font-weight: 400;
+  line-height: 0.9;
 }
 
 
