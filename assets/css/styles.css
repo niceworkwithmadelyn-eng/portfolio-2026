@@ -199,7 +199,12 @@
     font-style: normal;
     font-display: swap;
 }
-
+@font-face {
+    font-family: 'Asphodel';
+    src: url('../fonts/Asphodel.otf') format('opentype');
+    font-style: normal;
+    font-display: swap;
+}
   
 :root {
   /* Colour: neutral ground, dark ink, two quiet accents.
