@@ -228,7 +228,7 @@
 
 .hero-name span {
   display: block;
-  line-height: 0.9;
+  line-height: 1;
 }
 
 :root {
